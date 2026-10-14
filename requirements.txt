@@ -1,0 +1,24 @@
+# Python Crash Course (3rd Edition) - all third-party packages for the whole project
+# Install everything at once (Windows, using Python 3.13):
+#     py -3.13 -m pip install -r requirements.txt
+# macOS / Linux:
+#     python3.13 -m pip install -r requirements.txt
+
+# Chapters 12-14: Alien Invasion game (+ related Try It Yourself exercises)
+pygame>=2.6.1
+
+# Chapter 15: Generating Data (matplotlib plots, Plotly dice charts)
+matplotlib>=3.8
+plotly>=5.18
+pandas>=2.2          # used internally by Plotly Express
+
+# Chapter 17: Working with APIs
+requests>=2.31
+
+# Chapter 11 (and Chapter 17's test file): Testing Your Code
+pytest>=8.0
+
+# Chapters 18-20: Learning Log Django project (+ Django exercises)
+Django>=5.2,<6.0
+django-bootstrap5>=24.3
+platformshconfig>=2.4.0   # imported by settings.py in Chapter 20's deployed projects
