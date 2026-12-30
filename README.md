@@ -1,4 +1,8 @@
-# 🐍 Python Crash Course (3rd Edition) — Code & Exercise Solutions
+<div align="center">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/hero-still.webp"><img src="docs/art/hero.webp" width="100%" alt="Python Crash Course: a blue and yellow python winds round the letters in a library after dark while twenty numbered chapter books hop out of the shelf"></picture>
+
+### Python Crash Course, 3rd Edition: code and exercise solutions
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B%20(3.13%20recommended)-3776AB?logo=python&logoColor=white)
 ![pygame](https://img.shields.io/badge/pygame-2.6%2B-green)
@@ -7,6 +11,8 @@
 ![Chapters](https://img.shields.io/badge/chapters-20-orange)
 ![Python files](https://img.shields.io/badge/.py%20files-1%2C115-blue)
 
+</div>
+
 The complete code for **[Python Crash Course, 3rd Edition](https://nostarch.com/python-crash-course-3rd-edition)** by **Eric Matthes** (No Starch Press), organized into one folder per chapter. Each chapter includes the book's example programs and the solutions to its **Try It Yourself** exercises.
 
 One `requirements.txt` installs every package for the whole book with a single command.
@@ -14,7 +20,7 @@ One `requirements.txt` installs every package for the whole book with a single c
 > [!NOTE]
 > All book code, exercise solutions, data files, images, and cheat sheets come from the author's official resources repository, **[ehmatthes/pcc_3e](https://github.com/ehmatthes/pcc_3e)**, and are unchanged. This repository only reorganizes them by chapter and adds setup tooling and documentation. All rights to the book and its code belong to Eric Matthes and No Starch Press.
 
----
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A monitor in the library plays the real Alien Invasion game from chapter 14, beside a framed random walk from chapter 15"></picture>
 
 ## 📑 Table of Contents
 
@@ -27,9 +33,8 @@ One `requirements.txt` installs every package for the whole book with a single c
 - [Troubleshooting](#-troubleshooting)
 - [Credits](#-credits)
 
----
-
-## 🚀 Quick Start
+<a name="-quick-start"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-start-still.webp"><img src="docs/art/title-start.webp" width="100%" alt="Quick start"></picture>
 
 ```bash
 git clone https://github.com/RajdipDhar2007/Python_Crash_Course.git
@@ -59,9 +64,8 @@ cd Chapter_01_Getting_Started
 py -3.13 hello_world.py
 ```
 
----
-
-## 📚 Chapters
+<a name="-chapters"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-chapters-still.webp"><img src="docs/art/title-chapters.webp" width="100%" alt="20 chapters: Chapters"></picture>
 
 | # | Chapter | Topics | Solutions |
 |:-:|---|---|:-:|
@@ -90,9 +94,8 @@ py -3.13 hello_world.py
 
 > Chapter 1's exercises (exploring python.org, deliberate typos, and listing project ideas) don't produce saved programs, so that chapter has no solution files.
 
----
-
-## 🗂 Repository Structure
+<a name="-repository-structure"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-structure-still.webp"><img src="docs/art/title-structure.webp" width="100%" alt="Structure: Repository Structure"></picture>
 
 ```text
 Python_Crash_Course/
@@ -122,9 +125,8 @@ Inside each chapter:
 | Section folders (e.g. `rolling_dice/`, `shooting_bullets/`) | Programs grouped by book section. For Alien Invasion and Learning Log, each folder is a **complete, runnable snapshot** of the project at that stage. |
 | `Try_It_Yourself/` | Exercise solutions. Multi-file solutions have their own folders, e.g. `ex_14_5_high_score/`. |
 
----
-
-## 📦 Requirements
+<a name="-requirements"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-needs-still.webp"><img src="docs/art/title-needs.webp" width="100%" alt="Imports: Requirements"></picture>
 
 - **Python 3.10+**, with **3.13 recommended**
 - Third-party packages, all listed in [`requirements.txt`](requirements.txt):
@@ -166,9 +168,8 @@ On macOS/Linux, use `python3.13 -m venv pcc_env` and `source pcc_env/bin/activat
 
 </details>
 
----
-
-## ▶️ Running Programs
+<a name="-running-programs"></a><a name="️-running-programs"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-run-still.webp"><img src="docs/art/title-run.webp" width="100%" alt="Run it: Running Programs"></picture>
 
 > [!IMPORTANT]
 > **Always `cd` into a program's folder before running it.** Many programs load files (CSV/JSON data, `images/ship.bmp`, text files) using paths relative to the current folder. Running them from another folder causes `FileNotFoundError`.
@@ -213,9 +214,8 @@ Then visit <http://localhost:8000/>. The admin site is at `/admin/`.
 
 > The `requirements.txt` files *inside* the Chapter 20 deployment folders are the author's pinned versions for deploying to Platform.sh. Use the root `requirements.txt` for local work.
 
----
-
-## ⚠️ Programs That Fail on Purpose
+<a name="-programs-that-fail-on-purpose"></a><a name="️-programs-that-fail-on-purpose"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-fail-still.webp"><img src="docs/art/title-fail.webp" width="100%" alt="Meant to fail: Programs That Fail on Purpose"></picture>
 
 The book sometimes shows broken code to explain error messages. These files are **meant** to fail:
 
@@ -232,9 +232,8 @@ The book sometimes shows broken code to explain error messages. These files are 
 | `Chapter_10…/partial_programs/exceptions/division_calculator_0_first_version.py` | `ZeroDivisionError` |
 | `Chapter_16…/the_csv_file_format/partial_programs/death_valley_highs_lows_1_no_try_catch.py` | Crash on missing data |
 
----
-
-## 🛠 Troubleshooting
+<a name="-troubleshooting"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-help-still.webp"><img src="docs/art/title-help.webp" width="100%" alt="Debug: Troubleshooting"></picture>
 
 | Problem | Fix |
 |---|---|
@@ -248,18 +247,16 @@ The book sometimes shows broken code to explain error messages. These files are 
 | Django: `no such table` | Run `py -3.13 manage.py migrate` in that project folder. |
 | Program seems frozen | It's probably waiting for keyboard input. Type a response, or `quit`/`q` where supported. |
 
----
-
-## ✅ Verification
+<a name="-verification"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-checks-still.webp"><img src="docs/art/title-checks.webp" width="100%" alt="Verified: Verification"></picture>
 
 - 1,115 `.py` files, matching the official repository with nothing missing or renamed
 - Every file syntax-checked. The only failures are the intentional error examples above.
 - Standard-library and matplotlib programs executed successfully
 - All local imports and referenced data/image files confirmed present
 
----
-
-## 🙏 Credits
+<a name="-credits"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-credits-still.webp"><img src="docs/art/title-credits.webp" width="100%" alt="Credits"></picture>
 
 - **Book & code:** [*Python Crash Course, 3rd Edition*](https://nostarch.com/python-crash-course-3rd-edition) by **Eric Matthes**, published by **No Starch Press**
 - **Official resources:** [github.com/ehmatthes/pcc_3e](https://github.com/ehmatthes/pcc_3e) · [ehmatthes.github.io/pcc_3e](https://ehmatthes.github.io/pcc_3e/)
@@ -267,11 +264,17 @@ The book sometimes shows broken code to explain error messages. These files are 
 
 If this helps you learn Python, consider buying the book to support the author.
 
----
-
 ## 👤 Maintainer
 
 This repository was organized by **Rajdip Dhar** as a study resource. The organization and tooling are his; the book code and solutions are not.
 
 - 📧 Email: [rajdipdharofficial@gmail.com](mailto:rajdipdharofficial@gmail.com)
 - 🐙 GitHub: [@RajdipDhar2007](https://github.com/RajdipDhar2007)
+
+<div align="center">
+
+<a href="https://github.com/RajdipDhar2007/Python_Crash_Course/stargazers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/foot-still.webp"><img src="docs/art/foot.webp" width="100%" alt="print(star): the letters of a print statement with a gold star between the brackets"></picture></a>
+
+<sub>The films on this page are 3D scenes built and path traced in Blender for this README. The monitor plays the repository's own programs: the Alien Invasion game from chapter 14 and the random walk from chapter 15. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
+
+</div>
